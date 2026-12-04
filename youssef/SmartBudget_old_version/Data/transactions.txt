@@ -1,5 +1,0 @@
-# SmartBudget transactions file. Format: id|type|category|amount|description|date
-NEXT_ID|4
-1|Income|Salary|6000.00|November salary|2026-12-01
-2|Income|Freelance|3000.00|cs|2026-12-05
-3|Expense|Food|2000.00|food|2026-12-04

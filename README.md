@@ -1,5 +1,16 @@
 # SmartBudget – Personal Finance & Budget Analyzer (C++17, Windows)
 
+## ▶ How to run (no installation needed)
+
+1. On this GitHub page click the green **Code** button → **Download ZIP**.
+2. Right-click the ZIP → **Extract All** (do not run it from inside the ZIP).
+3. Open the extracted folder and double-click **`SmartBudget.exe`**.
+4. If Windows shows *"Windows protected your PC"*: click **More info** → **Run anyway**
+   (this appears for any downloaded program that is not signed).
+
+The program creates its own `Data` folder next to the `.exe` the first time it runs.
+Older versions (console, for comparison) are in `old_versions/` – you don't need them.
+
 A Windows desktop app to track income, expenses and monthly budgets, with analysis,
 reports, month comparison, search and sort. Currency: EGP.
 Written in standard C++17 plus the Windows API (`windows.h`), which comes with every
