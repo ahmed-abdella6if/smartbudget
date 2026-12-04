@@ -1,0 +1,2 @@
+# SmartBudget budgets file. Format: year|month|category|amount
+2026|12|Bills|2000.00

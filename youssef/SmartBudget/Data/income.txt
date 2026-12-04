@@ -1,0 +1,2 @@
+# SmartBudget income file (monthly salary). Format: year|month|amount|transactionId|date|description
+2026|12|6000.00|1|2026-12-01|November salary
